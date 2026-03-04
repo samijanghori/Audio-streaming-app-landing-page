@@ -31,7 +31,7 @@ sudo git clone https://github.com/codewithsadee/pod-audio_sreaming-app-landing_p
 Windows:
 
 ```bash
-git clone https://github.com/codewithsadee/pod-audio_sreaming-app-landing_page.git
+[git clone https:/.git](https://github.com/samijanghori/Audio-streaming-app-landing-page)****
 ```
 
 ## Contact
